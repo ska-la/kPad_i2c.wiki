@@ -6,15 +6,8 @@
 
 *Last two items are needed to realize keypad behind an i2c converter.*
 
-**HOWTO FOR PLAIN KEYPAD.**
-
-*Simply connect your keypad to digital pins of Arduino board. Download and copy the library to* sketchbook/libraries/ *and then use example kPad_simple.ino or include the library to your sketch:*
-
-```
-#include "kPad_i2c.h"
-...
-void setup() {
-```
+* [**HOWTO FOR PLAIN KEYPAD.**](https://github.com/ska-la/kPad_i2c/wiki/Plain-keypad-How-To)
+* [**HOWTO FOR I2C KEYPAD.**](https://github.com/ska-la/kPad_i2c/wiki/I2C-keypad-How-To)
 
 **Pic 1**
 
