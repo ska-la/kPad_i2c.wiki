@@ -8,4 +8,19 @@
 
 **HOWTO FOR PLAIN KEYPAD.**
 
-Simply connect your keypad to digital pins of Arduino board.
+*Simply connect your keypad to digital pins of Arduino board.*
+
+**Pic 1**
+
+![Pic1](https://github.com/ska-la/kPad_i2c/wiki/images/img-0.jpg)
+
+**Pic 2**
+
+![Pic2](https://github.com/ska-la/kPad_i2c/wiki/images/img-1.jpg)
+
+**Pic 3**
+
+![Pi3](https://github.com/ska-la/kPad_i2c/wiki/images/img-2.jpg)
+
+---
+
