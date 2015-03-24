@@ -22,7 +22,7 @@ Methods:
 
 ---
 
-'<table width="75%" rules="none" border="0"><tr>
+'<table width="85%" rules="none" border="0"><tr>
 <td width="33%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-1.jpg" width="85%" height="85%"/></td>
 <td width="33%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-3.jpg" width="85%" height="85%"/></td>
 <td width="33%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-4.jpg" width="85%" height="85%"/></td>
