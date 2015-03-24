@@ -5,21 +5,16 @@
 *When DIY:*
 
 1.*include the library to your sketch:*
-
-```
+```c
 #include "kPad_i2c.h"
-...
-void setup() {
 ```
-
 2.*Define keypad matrix size (4x4 for example)...*
-```
+```c
 #define PAD_ROWS      4
 #define PAD_COLS      4
 ```
-
-*...and define keypad's chars table:*
-```
+*...and keypad's chars table:*
+```c
 char symbolChart[PAD_ROWS][PAD_COLS] = {
   {'1','2','3','A'},
   {'4','5','6','B'},
@@ -27,9 +22,8 @@ char symbolChart[PAD_ROWS][PAD_COLS] = {
   {'*','0','#','D'}
 };
 ```
-
 3.*Define DIGITAL pins of Arduino board, which used by keypad:*
-```
+```c
 byte padPinIn[] = {2,3,4,5};
 byte padPinOut[] = {6,7,8,9};
 ```
