@@ -34,13 +34,16 @@ Methods:
 
 ![Pic3](https://github.com/ska-la/kPad_i2c/wiki/images/img-4.jpg)
 
-**Pic 4**
-
-![Pic4](https://github.com/ska-la/kPad_i2c/wiki/images/img-0.jpg)
-
-**Pic 5**
-
-![Pic5](https://github.com/ska-la/kPad_i2c/wiki/images/img-2.jpg)
-
 ---
 
+'<table><style scoped>
+table {width: 100%;rules: none;border: 0;}
+td {align: center;}
+h5 {color: red;}
+</style>
+<tr><td><h5>Pic 4</h5></td><td><h5>Pic 5</h5></td></tr><tr>
+<td><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-0.jpg"/></td>
+<td><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-2.jpg"/></td>
+</tr></table>'
+
+---
