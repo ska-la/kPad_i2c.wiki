@@ -1,8 +1,8 @@
 *Simply connect your keypad to digital pins of Arduino board.*
 
 <table width="75%"><tr>
-<td width="50%"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-12.jpg"/></td>
-<td><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-02.jpg"/></td>
+<td width="50%"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-12.jpg" width="75%"/></td>
+<td><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-02.jpg" width="75%"/></td>
 </tr></table>
 
 *Download and copy the library to* sketchbook/libraries/ *and then use example kPad_simple.ino.*
