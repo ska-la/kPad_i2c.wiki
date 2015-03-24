@@ -27,7 +27,9 @@ Methods:
 <td width="33%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-3.jpg" width="50%" height="50%"/></td>
 <td width="33%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-4.jpg" width="50%" height="50%"/></td>
 </tr><tr><td width="33%" align="center"><h5>Pic 1</h5></td><td width="33%" align="center"><h5>Pic 2</h5></td><td width="33%" align="center"><h5>Pic 3</h5></td>
-</tr><tr>
+</tr></table>
+<br>
+<table width="50%" rules="none" border="0"><tr>
 <td width="50%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-0.jpg" width="50%" height="50%"/></td>
 <td width="50%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-2.jpg" width="50%" height="50%"/></td>
 </tr><tr><td width="50%" align="center"><h5>Pic 4</h5></td><td width="50%" align="center"><h5>Pic 5</h5></td>
