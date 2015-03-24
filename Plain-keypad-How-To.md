@@ -1,4 +1,10 @@
-*Simply connect your keypad to digital pins of Arduino board. Download and copy the library to* sketchbook/libraries/ *and then use example kPad_simple.ino or include the library to your sketch:*
+*Simply connect your keypad to digital pins of Arduino board.*
+
+*Download and copy the library to* sketchbook/libraries/ *and then use example kPad_simple.ino.*
+
+*When DIY:*
+
+1.*include the library to your sketch:*
 
 ```
 #include "kPad_i2c.h"
@@ -6,3 +12,24 @@
 void setup() {
 ```
 
+2.*Define keypad matrix size (4x4 for example)...*
+```
+#define PAD_ROWS      4
+#define PAD_COLS      4
+```
+
+*...and define keypad's chars table:*
+```
+char symbolChart[PAD_ROWS][PAD_COLS] = {
+  {'1','2','3','A'},
+  {'4','5','6','B'},
+  {'7','8','9','C'},
+  {'*','0','#','D'}
+};
+```
+
+3.*Define DIGITAL pins of Arduino board, which used by keypad:*
+```
+byte padPinIn[] = {2,3,4,5};
+byte padPinOut[] = {6,7,8,9};
+```
