@@ -12,7 +12,7 @@
 
 Methods:
 * *init() acepts a parameter only when you realize i2c interface (i2c adapter address).*
-* *setDelay() - non blocking method (simply ignores your input during a delay time), sets up a delay magnitude. There is a default delay (250 msec). If you don't like the delay, set another. There isn't an input verifying, so use only sanity values of msecs (from 100 to 500 for example).*
+* *setDelay() - non-blocking method (simply ignores your input during a delay time), sets up a delay magnitude. There is a default delay (250 msec). If you don't like the delay, set another. There isn't an input verifying, so use only sanity values of msecs (from 100 to 500 for example).*
 * *read() returns a token of a pressed key.*
 
 ---
