@@ -15,7 +15,8 @@ Methods:
 * *setDelay() - non-blocking method (simply ignores your input during a delay time), sets up a delay magnitude. There is a default delay (250 msec). If you don't like the delay, set another. There isn't an input verifying, so use only sanity values of msecs (from 100 to 500 for example).*
 * *read() returns a token of a pressed key.*
 
-<h5><span id="install">INSTALL.</span></h5>
+**INSTALL.**
+
 *To use the library in a sketch, select it from Arduino IDE's menu* **Sketch > Import Library > Add Library**.
 
 ---
