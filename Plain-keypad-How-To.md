@@ -5,7 +5,7 @@
 <td><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-02.jpg" width="75%"/></td>
 </tr></table>
 
-*Download and copy the library to* sketchbook/libraries/ *and then use example kPad_simple.ino.*
+*Download and copy ([INSTALL](https://github.com/ska-la/kPad_i2c/wiki#install)) the library to* sketchbook/libraries/ *and then use example kPad_simple.ino.*
 
 *When DIY:*
 
