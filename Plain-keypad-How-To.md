@@ -13,7 +13,7 @@
 ```c
 #include "kPad_i2c.h"
 ```
-2.*Define keypad matrix size (4x4 for example)...*
+2.*Define keypad's matrix size (4x4 for example)...*
 ```c
 #define PAD_ROWS      4
 #define PAD_COLS      4
