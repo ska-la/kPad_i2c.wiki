@@ -32,3 +32,22 @@ char symbolChart[PAD_ROWS][PAD_COLS] = {
 byte padPinIn[] = {2,3,4,5};
 byte padPinOut[] = {6,7,8,9};
 ```
+4.*Create a keypad instance:*
+```c
+kPad kp = kPad((char *)symbolChart,padPinIn,padPinOut,(byte)PAD_ROWS,(byte)PAD_COLS);
+```
+5.*more coding..*
+```c
+void setup() {
+  Serial.begin(115200);
+  kp.init();
+}
+
+void loop() {
+  char smbl = kp.read();
+  if (smbl) {
+    Serial.write(smbl);
+  }
+}
+```
+6.*check the sketch and upload into a Arduino board. FINISH.*
