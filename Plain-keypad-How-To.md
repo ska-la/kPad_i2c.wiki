@@ -7,6 +7,22 @@
 
 *Download and copy (look at [INSTALL](https://github.com/ska-la/kPad_i2c/wiki)) the library to* sketchbook/libraries/ *and then use example kPad_simple.ino.*
 
+**IMPORTANT!**
+
+*You must edit file* **_kPad_i2c.h_** *before upload a sketch to Arduino board (it's easy). Why? By default the library assumes that we use a keypad through i2c interface. At the start of the file comment out a string with two straight slashes:*
+
+*before:*
+```c
+#define _WIRE_H_
+```
+*after:*
+```c
+//#define _WIRE_H_
+```
+*That's all!*
+
+---
+
 *When DIY:*
 
 1.*include the library to your sketch:*
