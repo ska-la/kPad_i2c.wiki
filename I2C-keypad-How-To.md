@@ -12,6 +12,14 @@
 
 ![Pic 2](https://github.com/ska-la/kPad_i2c/wiki/images/img-51.jpg)
 
+<table width="75%"><tr>
+<td width="50%" align="center"><h5>Pic 3</h5></td>
+<td align="center"><h5>Pic 4</h5></td>
+</tr><tr>
+<td width="50%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-52.jpg" width="75%"/></td>
+<td align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-53.jpg" width="75%"/></td>
+</tr></table>
+
 **CAUTION!**
 
 *Don't remove a cap into a purple oval* (**Pic 2**). *It's responded for ..*
