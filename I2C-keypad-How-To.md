@@ -1,15 +1,23 @@
 **HARDWARE DETAILS.**
 
-*What we have on a board? On the schematic diagram* (**Pic 1**) *it's concluded into a purple square.*
+*What we have on a board? On the schematic diagram* (**Pic 1**) *it's included into a purple square. Pins 9(En), 10(R/W), 11(Rs) and 12 (PCF8574 chip) are connected to keypad's inputs (look at [plain keypad explanation](https://github.com/ska-la/kPad_i2c/wiki/Plain-keypad-How-To)). Pins 4-7 (D4-D7) are connected to a keypad's outputs and pulled up (to +5V) with 1 kOhm resistors (4 pieces) each.*
 
 **Pic 1**
 
 ![Pic 1](https://github.com/ska-la/kPad_i2c/wiki/images/img-50.jpg)
 
+*Pins 4-7 of PCF8574 correspond to a LCD I2C interface board's leads into a green square* (**Pic 2**). *And pins 9-12 correspond to leads into a domain with red border.*
 
 **Pic 2**
 
 ![Pic 2](https://github.com/ska-la/kPad_i2c/wiki/images/img-51.jpg)
 
+**CAUTION!**
+
+*Don't remove a cap into a purple oval* (**Pic 2**). *It's responded for ..*
+
 ---
 
+**SOFTWARE.**
+
+*Test an included example kPad_i2c.ino .*
