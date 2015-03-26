@@ -16,8 +16,8 @@
 <td width="50%" align="center"><h5>Pic 3</h5></td>
 <td align="center"><h5>Pic 4</h5></td>
 </tr><tr>
-<td width="50%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-52.jpg"/></td>
-<td align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-53.jpg"/></td>
+<td width="50%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-52.jpg" width="85%"/></td>
+<td align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-53.jpg" width="85%"/></td>
 </tr></table>
 
 **CAUTION!**
