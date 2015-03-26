@@ -22,8 +22,8 @@
 
 **CAUTION!**
 
-* *Don't remove a cap into a purple oval* (**Pic 2**). *It's responded for ..*
-* *Don't forget to change i2c address the board if you have device (like LCD) with the same I2C/TWI adapter. Simply solder one of the address pairs (A0-A2).*
+* *Don't remove a cap into a purple oval* (**Pic 2**). *It's responsible for the signal on board's pin 16 is correct.*
+* *Don't forget to change i2c address the board if you have device (like LCD) with the same I2C/TWI adapter. Simply solder one of the address pairs (A0-A2 into a domain of I2C address selector* **Pic 2**).
 
 ---
 
