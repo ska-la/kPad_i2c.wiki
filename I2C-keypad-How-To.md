@@ -6,7 +6,7 @@
 
 ![Pic 1](https://github.com/ska-la/kPad_i2c/wiki/images/img-50.jpg)
 
-*Pins 4-7 of PCF8574 correspond to a LCD I2C interface board's leads into a green square* (**Pic 2**). *And pins 9-12 correspond to leads into a domain with red border.*
+*Pins 4-7 of PCF8574 correspond to a LCD I2C interface board's pins into a green square* (**Pic 2**). *And pins 9-12 correspond to pins into a domain with red border.*
 
 **Pic 2**
 
@@ -22,7 +22,8 @@
 
 **CAUTION!**
 
-*Don't remove a cap into a purple oval* (**Pic 2**). *It's responded for ..*
+* *Don't remove a cap into a purple oval* (**Pic 2**). *It's responded for ..*
+* *Don't forget to change i2c address the board if you have device (like LCD) with the same I2C/TWI adapter. Simply solder one of the address pairs (A0-A2).*
 
 ---
 
