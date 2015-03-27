@@ -25,7 +25,7 @@
 ```c
 #define BOARD_MASK 0xF7
 ```
-*Why? Look at pictures 3 and 4. Colors green, emerald and yellow denote the same things on both pictures: transistor, two-pin connector with a cap and 16th pin of the I2C interface board. 16th pin of the board provides a signal from circuit's point into a yellow ring that's between transistor T1 and resistor R1.*
+*Why? Look at pictures 3 and 4. Colors green, emerald and yellow denote the same things on both pictures: transistor, two-pin connector with a cap and 16th pin of the I2C interface board. 16th pin of the board provides a signal from a point into a yellow ring that's between transistor T1 and resistor R1. As result, we have an inverted signal value of 12th pin of PCF8574 chip on 16th board's pin.*
 
 <table width="75%"><tr>
 <td width="50%" align="center"><h5>Pic 3</h5></td>
@@ -34,5 +34,10 @@
 <td width="50%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-52.jpg" width="85%"/></td>
 <td align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-53.jpg" width="85%"/></td>
 </tr></table>
+
+*Board's pins 4,5,6 and 16 form a low nibble of a control byte which we use to select a keypad row. And pins 11,12,13 and 14 form a high nibble which we use to detect what key is pressed. If you will use an own realization of i2c (on bare "remote I/O extender" like PCF8574) for a keypad without a I2C interface adapter, you must change BOARD_MASK definition:*
+```c
+#define BOARD_MASK 0xFF
+```
 
 *Test an included example kPad_i2c.ino .*
