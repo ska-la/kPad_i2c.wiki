@@ -12,6 +12,21 @@
 
 ![Pic 2](https://github.com/ska-la/kPad_i2c/wiki/images/img-51.jpg)
 
+**CAUTION!**
+
+* *Don't remove a cap into a purple oval* (**Pic 2**). *It's responsible for the signal on board's pin 16 is correct.*
+* *Don't forget to change i2c address the board if you have device (like LCD) with the same I2C/TWI adapter. Simply solder together one of the address pairs (A0-A2 into a domain of I2C address selector* **Pic 2**).
+
+---
+
+**SOFTWARE DETAILS.**
+
+*File kPad_i2c.h has such definition:*
+```c
+#define BOARD_MASK 0xF7
+```
+*Why? Look at pictures 3 and 4. Colors green, emerald and yellow denote the same things on both pictures: transistor, two-pin connector with a cap and 16th pin of the I2C interface board. 16th pin of the board provides a signal from circuit's point into a yellow ring that's between transistor T1 and resistor R1.*
+
 <table width="75%"><tr>
 <td width="50%" align="center"><h5>Pic 3</h5></td>
 <td align="center"><h5>Pic 4</h5></td>
@@ -19,14 +34,5 @@
 <td width="50%" align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-52.jpg" width="85%"/></td>
 <td align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-53.jpg" width="85%"/></td>
 </tr></table>
-
-**CAUTION!**
-
-* *Don't remove a cap into a purple oval* (**Pic 2**). *It's responsible for the signal on board's pin 16 is correct.*
-* *Don't forget to change i2c address the board if you have device (like LCD) with the same I2C/TWI adapter. Simply solder one of the address pairs (A0-A2 into a domain of I2C address selector* **Pic 2**).
-
----
-
-**SOFTWARE.**
 
 *Test an included example kPad_i2c.ino .*
