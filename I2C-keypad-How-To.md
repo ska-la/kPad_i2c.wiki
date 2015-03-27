@@ -35,7 +35,7 @@
 <td align="center"><img src="https://github.com/ska-la/kPad_i2c/wiki/images/img-53.jpg" width="85%"/></td>
 </tr></table>
 
-*Board's pins 4,5,6 and 16 form a low nibble of a control byte which we use to select a keypad row. And pins 11,12,13 and 14 form a high nibble which we use to detect what key is pressed. If you will use an own realization of i2c (on bare "remote I/O extender" like PCF8574) for a keypad without a I2C interface adapter, you must change BOARD_MASK definition:*
+*Board's pins 4,5,6 and 16 form a low nibble of a control byte which we use to select a keypad row. And pins 11,12,13 and 14 form a high nibble which we use to detect which key is pressed. If you will use an own realization of i2c (on bare "remote I/O extender" like PCF8574) for a keypad without a I2C interface adapter, you must change BOARD_MASK definition:*
 ```c
 #define BOARD_MASK 0xFF
 ```
